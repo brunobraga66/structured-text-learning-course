@@ -4,8 +4,8 @@
 
 **From fundamentals to practical engineering projects.**
 
-![Exercises](https://img.shields.io/badge/Exercises-44-B45309?style=for-the-badge)
-![Modules](https://img.shields.io/badge/Modules-09-475569?style=for-the-badge)
+![Exercises](https://img.shields.io/badge/Exercises-100-B45309?style=for-the-badge)
+![Modules](https://img.shields.io/badge/Modules-13-475569?style=for-the-badge)
 
 [🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
 
@@ -28,6 +28,10 @@ I want to become a better programmer through hands-on practice, connecting Struc
 | [Data and Diagnostics](./exercises/07_Data_and_Diagnostics/) | 32–36 |
 | [Simulation and Testing](./exercises/08_Simulation_and_Testing/) | 37–40 |
 | [Projects](./exercises/09_Projects/) | 41–44 |
+| [Advanced Simulation](./exercises/10_Advanced_Simulation/) | 45–60 |
+| [Testing and Diagnostics](./exercises/11_Testing_and_Diagnostics/) | 61–75 |
+| [Data and Integration Models](./exercises/12_Data_and_Integration_Models/) | 76–90 |
+| [Full Projects](./exercises/13_Full_Projects/) | 91–100 |
 
 ## 💻 Getting started
 
@@ -137,6 +141,90 @@ Use an IEC 61131-3 Structured Text simulator; declarations and project setup dep
 - [44 — Dashboard model](./exercises/09_Projects/ex44.st)
 
 </details>
+
+<details>
+<summary>10 · Advanced Simulation</summary>
+
+- [45 — Pulse stretching](./exercises/10_Advanced_Simulation/ex45.st)
+- [46 — Falling edge](./exercises/10_Advanced_Simulation/ex46.st)
+- [47 — Debounce](./exercises/10_Advanced_Simulation/ex47.st)
+- [48 — Watchdog model](./exercises/10_Advanced_Simulation/ex48.st)
+- [49 — Hysteresis](./exercises/10_Advanced_Simulation/ex49.st)
+- [50 — Scaling](./exercises/10_Advanced_Simulation/ex50.st)
+- [51 — Clamp output](./exercises/10_Advanced_Simulation/ex51.st)
+- [52 — Moving average](./exercises/10_Advanced_Simulation/ex52.st)
+- [53 — Min max](./exercises/10_Advanced_Simulation/ex53.st)
+- [54 — Batch count](./exercises/10_Advanced_Simulation/ex54.st)
+- [55 — Shift rollover](./exercises/10_Advanced_Simulation/ex55.st)
+- [56 — Sequence number](./exercises/10_Advanced_Simulation/ex56.st)
+- [57 — Status word](./exercises/10_Advanced_Simulation/ex57.st)
+- [58 — Alarm acknowledgement](./exercises/10_Advanced_Simulation/ex58.st)
+- [59 — Function composition](./exercises/10_Advanced_Simulation/ex59.st)
+- [60 — Event history](./exercises/10_Advanced_Simulation/ex60.st)
+
+</details>
+
+<details>
+<summary>11 · Testing and Diagnostics</summary>
+
+- [61 — Scan order](./exercises/11_Testing_and_Diagnostics/ex61.st)
+- [62 — Boundary tests](./exercises/11_Testing_and_Diagnostics/ex62.st)
+- [63 — Timer reset](./exercises/11_Testing_and_Diagnostics/ex63.st)
+- [64 — Timer restart](./exercises/11_Testing_and_Diagnostics/ex64.st)
+- [65 — Counter overflow](./exercises/11_Testing_and_Diagnostics/ex65.st)
+- [66 — Invalid config](./exercises/11_Testing_and_Diagnostics/ex66.st)
+- [67 — Array bounds](./exercises/11_Testing_and_Diagnostics/ex67.st)
+- [68 — State transition tests](./exercises/11_Testing_and_Diagnostics/ex68.st)
+- [69 — Priority](./exercises/11_Testing_and_Diagnostics/ex69.st)
+- [70 — Fault latch test](./exercises/11_Testing_and_Diagnostics/ex70.st)
+- [71 — Reset edge](./exercises/11_Testing_and_Diagnostics/ex71.st)
+- [72 — Diagnostic flags](./exercises/11_Testing_and_Diagnostics/ex72.st)
+- [73 — Regression](./exercises/11_Testing_and_Diagnostics/ex73.st)
+- [74 — Trace export](./exercises/11_Testing_and_Diagnostics/ex74.st)
+- [75 — Test plan](./exercises/11_Testing_and_Diagnostics/ex75.st)
+
+</details>
+
+<details>
+<summary>12 · Data and Integration Models</summary>
+
+- [76 — Scan input fixture](./exercises/12_Data_and_Integration_Models/ex76.st)
+- [77 — Quality fixture](./exercises/12_Data_and_Integration_Models/ex77.st)
+- [78 — Machine fixture](./exercises/12_Data_and_Integration_Models/ex78.st)
+- [79 — Production fixture](./exercises/12_Data_and_Integration_Models/ex79.st)
+- [80 — Good parts](./exercises/12_Data_and_Integration_Models/ex80.st)
+- [81 — Alarm fixture](./exercises/12_Data_and_Integration_Models/ex81.st)
+- [82 — Status table](./exercises/12_Data_and_Integration_Models/ex82.st)
+- [83 — State model](./exercises/12_Data_and_Integration_Models/ex83.st)
+- [84 — Recipe table](./exercises/12_Data_and_Integration_Models/ex84.st)
+- [85 — Recipe selection](./exercises/12_Data_and_Integration_Models/ex85.st)
+- [86 — Offset validation](./exercises/12_Data_and_Integration_Models/ex86.st)
+- [87 — Runtime counters](./exercises/12_Data_and_Integration_Models/ex87.st)
+- [88 — Report structure](./exercises/12_Data_and_Integration_Models/ex88.st)
+- [89 — Data consistency](./exercises/12_Data_and_Integration_Models/ex89.st)
+- [90 — Offline integration](./exercises/12_Data_and_Integration_Models/ex90.st)
+
+</details>
+
+<details>
+<summary>13 · Full Projects</summary>
+
+- [91 — Production simulator](./exercises/13_Full_Projects/ex91.st)
+- [92 — Machine state simulator](./exercises/13_Full_Projects/ex92.st)
+- [93 — Alarm monitor](./exercises/13_Full_Projects/ex93.st)
+- [94 — Recipe manager](./exercises/13_Full_Projects/ex94.st)
+- [95 — Quality monitor](./exercises/13_Full_Projects/ex95.st)
+- [96 — Batch tracking](./exercises/13_Full_Projects/ex96.st)
+- [97 — Diagnostics library](./exercises/13_Full_Projects/ex97.st)
+- [98 — Event recorder](./exercises/13_Full_Projects/ex98.st)
+- [99 — Shift dashboard model](./exercises/13_Full_Projects/ex99.st)
+- [100 — Automation simulation toolkit](./exercises/13_Full_Projects/ex100.st)
+
+</details>
+
+## 📦 Resources
+
+[Sample input files](./resources/) are provided for file-based exercises. The final chapter (91–100) contains complete projects with deliverables and acceptance checks.
 
 ## 🌐 My learning series
 
